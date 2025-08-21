@@ -21,8 +21,7 @@ export default function Navbar() {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
-      const offset = 80;
-      const elementPosition = element.offsetTop - offset;
+      const elementPosition = element.offsetTop;
 
       window.scrollTo({
         top: elementPosition,
